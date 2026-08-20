@@ -1,11 +1,11 @@
 # Activecampaign Clone — White-Label Marketing Automation & CRM Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxchimp.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxdemo.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/activecampaign-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/activecampaign-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/activecampaign-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/activecampaign-clone/#features)
 
-**MXChimp** is a production-ready, white-label Activecampaign clone: a complete marketing-automation & CRM platform with campaigns, automation, and admin console — delivered with **100% source code ownership** in **6 working days**.
+**MXDemo** is a production-ready, white-label Activecampaign clone: a complete marketing-automation & CRM platform with campaigns, automation, and admin console — delivered with **100% source code ownership** in **6 working days**.
 
 > 📧 **See it running before you talk to anyone.** Live marketer console, customer portal, and admin dashboard — demo credentials are printed on the [solution page](https://miracuves.com/activecampaign-clone#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 Marketer App | [mas.mimeld.com](https://mas.mimeld.com) | Send campaigns, automation, push, reports |
-| 🌐 Web Dashboard | [mxchimp.mimeld.com](https://mxchimp.mimeld.com) | Full marketing automation in browser |
+| 🌐 Web Dashboard | [mxdemo.mimeld.com](https://mxdemo.mimeld.com) | Full marketing automation in browser |
 | 👤 Customer Portal | [Solution page → Demo](https://miracuves.com/activecampaign-clone#demo) | Subscriptions, preferences, history |
 | 🛠️ Admin Dashboard | [Solution page → Demo](https://miracuves.com/activecampaign-clone#demo) | Users, plans, billing, deliverability |
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,499**, transparent on the [solution page](https://miracuves.com/activecampaign-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,499**, transparent on the [solution page](https://miracuves.com/activecampaign-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom marketing-automation platforms run $80k–$400k and 6–12 months. A prov
 ## 📚 Resources
 
 - 📖 [Activecampaign Clone — Full Solution Page](https://miracuves.com/activecampaign-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Marketing Automation App Cost in 2026?](https://miracuves.com/activecampaign-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Activecampaign Clone Script in 2026](https://miracuves.com/activecampaign-clone/blog/) features, pricing & launch guide
-- 🧠 [Deliverability Is the Moat — How to Get to the Inbox](https://miracuves.com/activecampaign-clone/blog/) DKIM/SPF/DMARC, IP warmup
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/activecampaign-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Marketing Automation App Cost in 2026?](https://miracuves.com/activecampaign-clone#features) pricing breakdown & what's included
+- 📝 [Best Activecampaign Clone Script in 2026](https://miracuves.com/activecampaign-clone#features) features, pricing & launch guide
+- 🧠 [Deliverability Is the Moat — How to Get to the Inbox](https://miracuves.com/activecampaign-clone#features) DKIM/SPF/DMARC, IP warmup
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/activecampaign-clone#faq) every claim we make, verified
+- 💻 [Activecampaign Clone — Technical Stack](https://miracuves.com/activecampaign-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Activecampaign Clone — How It Works / User Flow](https://miracuves.com/activecampaign-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom marketing-automation platforms run $80k–$400k and 6–12 months. A prov
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/activecampaign-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/activecampaign-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: activecampaign clone, activecampaign clone script, marketing automation, email marketing, CRM, white label Mailchimp, automation builder, Flutter CRM, Node.js CRM*
 
@@ -106,9 +108,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Activecampaign Clone
-{MX_NAME}         MXChimp
+{MX_NAME}         MXDemo
 {CATEGORY}        Marketing Automation & CRM Platform
-{DEMO_WEB}        mxchimp.mimeld.com
+{DEMO_WEB}        mxdemo.mimeld.com
 {PRICE}           $2,499
 {SLUG}            activecampaign-clone
 {SOLUTION_URL}    https://miracuves.com/activecampaign-clone/
